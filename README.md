@@ -71,3 +71,7 @@ This removes the Xorg config file and restores `displays.xml`. Log out or reboot
 - **The screen still doesn't resize.** Confirm you're in an X11 session (`echo $XDG_SESSION_TYPE`) and that `vmtoolsd -n vmusr` is running (`ps aux | grep vmusr`).
 
 Tested on Ubuntu 26.10 (Xubuntu) with open-vm-tools 13.0.10.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
